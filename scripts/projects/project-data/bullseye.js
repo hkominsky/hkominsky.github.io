@@ -1,7 +1,7 @@
 export default { 
   title: "Bullseye",
   description:
-    "A comprehensive market intelligence platform made simple.",
+    "A research platform that maps how financial news spreads and tests it against market moves.",
   heroImage: {
     src: "/projects/pages/bullseye/images/bullseye.png",
     alt: "Bullseye Screenshot"
@@ -14,52 +14,56 @@ export default {
     },
   ],
   overview: [
-    "Bullseye allows users to track stock tickers and generate on-demand email reports",
-    "A FastAPI backend and React frontend provide JWT authentication with OAuth support, dark/light mode, and watchlist management with validated tickers",
-    "Reports aggregate company financials, metrics, news, sentiment analysis, and performance charts delivered via SendGrid, with all data persisted in a PostgreSQL database",
-    "Full-stack test coverage is provided through Jest and Pytest"
+    "Bullseye studies how financial news spreads by ingesting articles, forum posts, and SEC filings for a set of stocks and grouping them into narratives with text embeddings",
+    "A candidate diffusion graph is reconstructed for each narrative, measuring how coverage moved across more than 3,000 sources and 56,000 items",
+    "Diffusion measures are aligned with daily market data without look-ahead and tested against a baseline using event studies, nested regressions, and walk-forward prediction",
+    "On the current five stock sample, diffusion features showed no reliable improvement over the baseline, reported with sample sizes, intervals, and multiple-testing corrections",
+    "A FastAPI backend and React frontend provide JWT authentication with OAuth support, dark/light mode, and an interactive dashboard, with all data persisted in a PostgreSQL database",
+    "Full-stack test coverage is provided through Vitest and Pytest"
   ],
   techStack: [
     "Python",
     "FastAPI",
     "PostgreSQL",
-    "SQL",
+    "SQLAlchemy",
+    "scikit-learn",
+    "statsmodels",
     "React",
     "TypeScript",
-    "HTML",
-    "CSS",
+    "Plotly",
+    "Cytoscape.js",
+    "Docker",
   ],
   timeline: [
-    { date: "July 2025", description: "Integrated EDGAR, Finnhub, Alpha Vantage, and yFinance APIs" },
-    { date: "Aug 2025", description: "Created email templates and connected SendGrid" },
-    { date: "Aug 2025", description: "Added financial ratios, metrics, and performance charts" },
-    { date: "Aug 2025", description: "Integrated corporate/retail sentiment and sector comparisons" },
-    { date: "Sep 2025", description: "Designed PostgreSQL schema for user management and report persistence" },
+    { date: "July 2025", description: "Integrated GDELT, Hacker News, EDGAR, and yFinance ingestion with a PostgreSQL research schema" },
+    { date: "Aug 2025", description: "Added text embeddings, event classification, sentiment, and narrative clustering" },
+    { date: "Aug 2025", description: "Built diffusion graph inference with cascade metrics and source influence statistics" },
+    { date: "Aug 2025", description: "Added market alignment, event studies, nested regressions, and walk-forward prediction" },
     { date: "Sep 2025", description: "Built FastAPI backend with JWT and OAuth integration" },
-    { date: "Sep 2025", description: "Developed React frontend with watchlist management" },
+    { date: "Sep 2025", description: "Developed React dashboard with narrative, diffusion network, market response, and research lab pages" },
     { date: "Oct 2025", description: "Added dark/light mode and password reset functionality" },
-    { date: "Oct 2025", description: "Completed testing and deployed platform" }
+    { date: "Oct 2025", description: "Added Docker Compose stack and GitHub Actions for lint, tests, and builds" }
   ],
   gallery: [
     {
-      src: "/projects/pages/bullseye/images/login.png",
-      alt: "Login Page Screenshot",
-      caption: "Login Page"
+      src: "/projects/pages/bullseye/images/explorer.png",
+      alt: "Explorer Screenshot",
+      caption: "Explorer Dashboard"
     },
     {
-      src: "/projects/pages/bullseye/images/dashboard.png",
-      alt: "Dashboard Screenshot",
-      caption: "Dashboard"
+      src: "/projects/pages/bullseye/images/diffusion.png",
+      alt: "Diffusion Network Screenshot",
+      caption: "Diffusion Network"
     },
     {
-      src: "/projects/pages/bullseye/images/database.png",
-      alt: "Database Screenshot",
-      caption: "PostgreSQL Database"
+      src: "/projects/pages/bullseye/images/market.png",
+      alt: "Market Response Screenshot",
+      caption: "Market Response"
     },
     {
-      src: "/projects/pages/bullseye/images/email.png",
-      alt: "Email Screenshot",
-      caption: "Sample Email"
+      src: "/projects/pages/bullseye/images/research.png",
+      alt: "Research Lab Screenshot",
+      caption: "Research Lab"
     }
   ]
 };
