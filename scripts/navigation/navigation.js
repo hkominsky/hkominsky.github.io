@@ -1,5 +1,6 @@
 // Centralized project list with full URL paths
 const projectMap = [
+  { path: 'projects/pages/information-diffusion/' },
   { path: 'projects/pages/market-brief/' },
   { path: 'projects/pages/perks-ffa/' },
   { path: 'projects/pages/bullseye/' },
