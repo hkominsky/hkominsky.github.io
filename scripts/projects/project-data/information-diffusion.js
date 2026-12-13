@@ -14,11 +14,7 @@ export default {
     }
   ],
   overview: [
-    "An event study that tracks NVDA minute by minute through eight news events, net of the market",
-    "All measurement rules were fixed in writing before any price was read",
-    "A second study measures how far and how fast the news spread to 29 related stocks and sector funds",
-    "NVDA repriced within one to five minutes, while related companies matched 8% to 50% of the move a few minutes later",
-    "Results are published as one interactive chart page that also fits phones"
+    "Information Diffusion is an event study of how fast Nvidia's stock priced eight news events about Jensen Huang in late 2026, and how that news spread to 29 related stocks and sector funds. I fixed the measurement rules in writing before reading any prices, then tracked each event minute by minute, net of the market. NVDA repriced within one to five minutes, while related companies matched 8% to 50% of the move a few minutes later. The results are published as one interactive chart page."
   ],
   techStack: [
     "Python",
