@@ -9,17 +9,29 @@ export default {
   info: [
     {
       type: "link",
+      label: "Live",
+      url: "https://hughkominsky.com/jensen-huang-information-diffusion/"
+    },
+    {
+      type: "link",
+      label: "Paper",
+      url: "https://github.com/hkominsky/jensen-huang-information-diffusion/blob/main/paper.md"
+    },
+    {
+      type: "link",
       label: "GitHub",
       url: "https://github.com/hkominsky/jensen-huang-information-diffusion"
     }
   ],
   overview: [
-    "Information Diffusion is an event study of how fast Nvidia's stock priced eight news events about Jensen Huang in late 2026, and how that news spread to 29 related stocks and sector funds. I fixed the measurement rules in writing before reading any prices, then tracked each event minute by minute, net of the market. NVDA repriced within one to five minutes, while related companies matched 8% to 50% of the move a few minutes later. The results are published as one interactive chart page."
+    "Information Diffusion is an event study of how fast Nvidia's stock priced eight news events about Jensen Huang in late 2026, and how that news spread to 30 related stocks and sector funds. Using two years of 1-minute prices, I compared each event with the same time of day on about 410 earlier trading days, net of the market. Five of the eight stood out, from -6.7% to +15.7%, and in four of those five, half of the 30-minute move came within about a minute. I also forecast Nvidia's volatility with gradient-boosted trees and ridge regression, which cut the standard benchmark's error by 3% and 6%, and used PCA to find three common forces behind the 31 tickers. The results are published as a short paper and an interactive chart page."
   ],
   techStack: [
     "Python",
     "Pandas",
     "NumPy",
+    "scikit-learn",
+    "SciPy",
     "SQLite",
     "JavaScript",
     "HTML",
@@ -32,7 +44,9 @@ export default {
     { date: "Dec 2026", description: "Built price storage in SQLite and timed each event from SEC EDGAR filings and press reports" },
     { date: "Dec 2026", description: "Measured NVDA's reaction to all eight events against ordinary trading windows" },
     { date: "Dec 2026", description: "Added the study of how the news spread to related companies and sectors" },
-    { date: "Dec 2026", description: "Moved every measurement to 1-minute bars and built the interactive chart page" }
+    { date: "Dec 2026", description: "Moved every measurement to 1-minute bars and built the interactive chart page" },
+    { date: "Dec 2026", description: "Tested each event against two years of trading days and forecast volatility with machine learning" },
+    { date: "Dec 2026", description: "Wrote up the methods, results and limits as a short paper" }
   ],
   gallery: [
     {
